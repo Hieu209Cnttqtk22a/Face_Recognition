@@ -1,0 +1,9 @@
+face_recognition
+opencv-python
+fastapi
+uvicorn
+python-multipart
+streamlit
+numpy
+Pillow
+requests
