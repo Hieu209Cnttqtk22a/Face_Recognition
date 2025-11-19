@@ -87,22 +87,38 @@
     - Return success status and message
     - _Requirements: 6.3, 6.4_
 
-- [ ] 4. Create data preparation scripts
-  - [ ] 4.1 Implement webcam capture script
+- [x] 4. Create data preparation scripts
+
+
+
+
+
+
+  - [x] 4.1 Implement webcam capture script
+
     - Create scripts/capture_myface.py to capture face images from webcam
     - Use OpenCV to open webcam and display live feed
     - Allow user to press 's' to save frame and 'q' to quit
     - Save images to myface/ directory with sequential numbering
     - _Requirements: 2.1_
 
-  - [ ] 4.2 Create embedding preparation script
+  - [x] 4.2 Create embedding preparation script
+
+
     - Create scripts/prepare_myface.py as wrapper for build_myface_embedding()
     - Add sys.path configuration to import backend modules
     - Call embedding generation function and print confirmation
     - _Requirements: 2.3, 2.4, 2.5_
 
-- [ ] 5. Build Streamlit web console
-  - [ ] 5.1 Create Streamlit app with UI components
+- [x] 5. Build Streamlit web console
+
+
+
+
+
+
+  - [x] 5.1 Create Streamlit app with UI components
+
     - Create web_console/app_streamlit.py with page configuration
     - Add title and description
     - Create sidebar with threshold slider and mode selection (upload vs webcam)
@@ -111,7 +127,9 @@
     - Display uploaded/captured image
     - _Requirements: 4.1, 4.4_
 
-  - [ ] 5.2 Implement backend API integration
+
+  - [x] 5.2 Implement backend API integration
+
     - Create helper function to convert PIL image to JPEG bytes
     - Implement recognize button click handler
     - Send POST request to backend /api/v1/recognize endpoint with image file
@@ -119,7 +137,9 @@
     - Handle connection errors and timeouts with appropriate messages
     - _Requirements: 4.2, 5.4_
 
-  - [ ] 5.3 Display recognition results
+  - [x] 5.3 Display recognition results
+
+
     - Parse JSON response from backend
     - Display full JSON for transparency
     - Show success/error message based on is_me status
@@ -127,7 +147,12 @@
     - Handle error responses from backend
     - _Requirements: 4.3, 4.5_
 
-- [ ] 6. Add comprehensive error handling and logging
+- [x] 6. Add comprehensive error handling and logging
+
+
+
+
+
   - Review all functions in face_utils.py for proper exception handling
   - Add try/except blocks in API endpoints with specific error messages
   - Configure Python logging module with INFO level and timestamp format
@@ -135,7 +160,12 @@
   - Ensure all error responses include descriptive Vietnamese messages
   - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.5_
 
-- [ ] 7. Create project documentation
+- [x] 7. Create project documentation
+
+
+
+
+
   - Create README.md with project overview and architecture description
   - Document installation steps (venv creation, pip install)
   - Document data preparation process (capture images, run prepare script)
@@ -146,7 +176,10 @@
   - Add troubleshooting section for common issues
   - _Requirements: 8.5_
 
-- [ ] 8. Write unit tests for core functionality
+- [-] 8. Write unit tests for core functionality
+
+
+
   - Create tests/ directory structure
   - Write unit tests for face_utils.py functions (load images, build embedding, compare)
   - Write unit tests for API endpoints using FastAPI TestClient
